@@ -1,0 +1,1 @@
+the user (2026-11-29): move the pinned X_eTaL to bcdd3530491d7277014cd650c65fa644c01e339c (main, 2026-11-29: w_ithout/e_nlist, the empty-text fill, the ledger fix), re-test for regressions, re-bless only intended golden changes, commit the lock files, and mark landed asks (QD9 data paths, a_mend, []N_GRID).
