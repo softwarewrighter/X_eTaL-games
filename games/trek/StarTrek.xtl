@@ -77,7 +77,7 @@ l:g_rid := { s -> 8 8 r_eshape -64 t_ake s }
 # :: Num a => a -> a
 ## Klingons in the galaxy and in this quadrant.
 l:k_lingons := { s -> '+ r_/ r_avel s l:g_alaxy 1 }
-# :: (Num a, Num b, Truthy b) => a -> b
+# :: Num a => a -> Int
 ## How many Klingons are in this quadrant.
 l:h_ere := { s -> '+ r_/ r_avel 4 <= l:g_rid s }
 

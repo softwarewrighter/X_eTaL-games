@@ -14,13 +14,13 @@ l:l_ines := { @ -> 8 3 r_eshape 1 2 3 4 5 6 7 8 9 1 4 7 2 5 8 3 6 9 1 5 9 3 5 7 
 ## (an 8 by 3 matrix of squares), summed along each row. 3 is a line of
 ## X, -3 a line of O.
 l:s_ums := { b -> '+ r_/_2 (l:l_ines @) s_elect b }
-# :: (Num a, Num b, Truthy b) => a -> b
+# :: Num a => a -> Int
 ## 1 when X has a line, -1 when O has, else 0.
 l:w_inner := { b ->
   s := l:s_ums b
   (3 m_ember? s) - -3 m_ember? s
 }
-# :: (Num a, Num b, Truthy b) => a -> b
+# :: Num a => a -> Int
 ## Whose turn: X (1) when the board has as many X as O, else O (-1).
 l:t_urn := { b -> 1 - 2 * 0 != '+ r_/ b }
 # :: (Any a, Num b) => a -> b
@@ -36,7 +36,7 @@ l:s_tatus := { b ->
   w := l:w_inner b
   f_irst (((w = 1) c_at (w = -1) c_at 0 = t_ally l:l_egal b) r_eplicate 1 2 3) c_at 0
 }
-# :: (Num a, Truthy a) => a -> Int -> a
+# :: Int -> Int -> Int
 ## The player to move takes square k.
 l:m_ove := { b k -> b + (l:t_urn b) * k = r_ange 9 }
 
@@ -56,10 +56,10 @@ l:p_icture := { b -> []G_RID (l:c_odes b) s_elect "OX123456789" }
 ## Which squares lie on which lines: a 9 by 8 table (square against line),
 ## from a 9 by 8 by 3 table of every square against every entry.
 l:o_n := { @ -> '| r_/_3 (r_ange 9) '= t_able l:l_ines @ }
-# :: (Num a, Num b, Truthy b) => a -> a -> b
+# :: Num a => a -> a -> Int
 ## For every square, whether a line through it sums to t.
 l:n_ear := { b t -> '| r_/_2 (l:o_n @) * 9 8 r_eshape t = l:s_ums b }
-# :: (Num a, Truthy a) => a -> Int
+# :: Int -> Int
 ## A quick player that rates every empty square at once: four features
 ## per square (it completes a line of the mover's, it blocks one of the
 ## other's, the center, a corner), a 4 by 9 matrix, weighted 1000, 100,
@@ -72,7 +72,7 @@ l:a_i := { b ->
   f_irst w_here r = 'm_ax r_/ r
 }
 
-# :: (Num a, Truthy a, Num b, Truthy b) => a -> b
+# :: Int -> Int
 ## A perfect player: minimax, written as negamax. A board's value with
 ## best play (1 X wins, -1 O wins, 0 a draw) is the winner if there is
 ## one, 0 when the board is full, else the mover's best: the mover times
@@ -86,7 +86,7 @@ l:v_alue := { b ->
   p := l:t_urn b
   p * 'm_ax r_/ p * '{ l:v_alue b l:m_ove _r } e_ach e
 }
-# :: (Num a, Truthy a) => a -> Int
+# :: Int -> Int
 ## Its move: the first legal square with the best value for the mover.
 l:b_est := { b ->
   e := l:l_egal b

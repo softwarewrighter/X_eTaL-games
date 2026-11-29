@@ -17,7 +17,7 @@ l:s_tatus : a -> a
 l:g_alaxy : a -> Int -> a
 l:g_rid : a -> a
 l:k_lingons : Num a => a -> a
-l:h_ere : (Num a, Num b, Truthy b) => a -> b
+l:h_ere : Num a => a -> Int
 l:u_pdate : Int -> Int -> Int
 l:p_ut : Int -> Int -> Int
 l:w_ithGrid : Int -> Int -> Int

@@ -3,4 +3,4 @@ l:t_urn : (Num a, Any b) => (Float, Int, a, b, Int) -> Float -> (Float, Int, a, 
 l:s_tatus : (Num a, Any b, Any c, Any d, Any e, Num f) => (a, b, c, d, e) -> f
 l:y_ou : (Num a, Any b, Any c) => (a, Int, Int, b, c) -> Int
 l:d_raw : (Float, Int, Int, a, Int) -> Char
-l:h_as : (Num a, Any b, Any c, Any d, Any e, Num f, Truthy f) => (a, b, c, d, e) -> f
+l:h_as : (Num a, Any b, Any c, Any d, Any e) => (a, b, c, d, e) -> Int

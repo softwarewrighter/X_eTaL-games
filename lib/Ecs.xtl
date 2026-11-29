@@ -16,7 +16,7 @@
 ## >> ec:a_live 3 2 r_eshape 1.0 7 0.0 0 1.0 9
 ## 1 0 1
 l:a_live := { W -> 0 < 1 s_elect_2 W }
-# :: (Num a, Num b, Truthy b) => a -> b
+# :: Num a => a -> Int
 ## How many entities are alive.
 l:c_ount := { W -> '+ r_/ 0 + l:a_live W }
 # :: Float -> (Int, Int, Float) -> Float

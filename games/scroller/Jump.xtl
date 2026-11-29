@@ -182,7 +182,7 @@ l:k_ey := { s name ->
 # :: (Any a, Any b, Any c, Any d) => (a, b, c, d) -> d
 ## 0 playing, 1 you reached the flag, 2 you were caught or fell.
 l:s_tatus := { (W, g, t, st) -> st }
-# :: (Num a, Any b, Any c, Any d, Num e, Truthy e) => (a, b, c, d) -> e
+# :: (Num a, Any b, Any c, Any d) => (a, b, c, d) -> Int
 ## How many of each are alive: you, walkers, coins, flags; and how many
 ## of them gravity and the ground act on (bodies).
 l:c_ounts := { (W, g, t, st) ->

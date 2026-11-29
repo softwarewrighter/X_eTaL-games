@@ -124,7 +124,7 @@ l:d_ots := { s -> (4 s_elect s) t_ake 4 d_rop s }
 # :: Int -> Int
 ## Each dot's result in the round: 0 not yet, 1 right, 2 wrong.
 l:r_esults := { s -> (4 s_elect s) t_ake (4 + 4 s_elect s) d_rop s }
-# :: (Num a, Truthy a) => Int -> a
+# :: Int -> Int
 ## 0 playing, 1 when every dot is answered.
 l:s_tatus := { s -> 0 + 0 = '+ r_/ 0 + 0 = l:r_esults s }
 

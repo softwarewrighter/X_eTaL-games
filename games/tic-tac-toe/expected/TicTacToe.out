@@ -1,16 +1,16 @@
 l:l_ines : Num a => Unit -> a
 l:s_ums : Num a => a -> a
-l:w_inner : (Num a, Num b, Truthy b) => a -> b
-l:t_urn : (Num a, Num b, Truthy b) => a -> b
+l:w_inner : Num a => a -> Int
+l:t_urn : Num a => a -> Int
 l:n_ew : (Any a, Num b) => a -> b
 l:l_egal : Num a => a -> Int
 l:s_tatus : (Num a, Num b) => a -> b
-l:m_ove : (Num a, Truthy a) => a -> Int -> a
+l:m_ove : Int -> Int -> Int
 l:c_odes : Num a => a -> Int
 l:v_iew : Num a => a -> Char
 l:p_icture : Num a => a -> Char
 l:o_n : Truthy a => Unit -> a
-l:n_ear : (Num a, Num b, Truthy b) => a -> a -> b
-l:a_i : (Num a, Truthy a) => a -> Int
-l:v_alue : (Num a, Truthy a, Num b, Truthy b) => a -> b
-l:b_est : (Num a, Truthy a) => a -> Int
+l:n_ear : Num a => a -> a -> Int
+l:a_i : Int -> Int
+l:v_alue : Int -> Int
+l:b_est : Int -> Int

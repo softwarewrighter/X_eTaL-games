@@ -19,7 +19,7 @@ l:u_nits := { @ -> 1 + ((9 * j) '+ t_able j) c_at (j '+ t_able 9 * j) c_at ((27 
 ## its column's and its box's, as a 3 by 81 table.
 l:h_omes := { @ -> 3 81 r_eshape 1 + (cell d_iv 9) c_at (9 + cell m_od 9) c_at 18 + (3 * cell d_iv 27) + (cell m_od 9) d_iv 3 }
 
-# :: (Num a, Truthy a) => Int -> a
+# :: Int -> Int
 ## The digits placed, one-hot: 81 by 9, a 1 at each filled cell's digit.
 l:o_nehot := { g -> 0 + g '= t_able r_ange 9 }
 # :: Num a => a -> a
@@ -34,7 +34,7 @@ l:p_erCell := { t ->
   h := l:h_omes @
   ((1 s_elect h) s_elect t) + ((2 s_elect h) s_elect t) + (3 s_elect h) s_elect t
 }
-# :: (Num a, Truthy a) => Int -> a
+# :: Int -> Int
 ## The candidates, 81 by 9: a digit is open in an empty cell when none
 ## of the cell's units holds it yet; a filled cell keeps its digit.
 l:c_andidates := { g ->
@@ -42,7 +42,7 @@ l:c_andidates := { g ->
   open := (g = 0) '* t_able 9 r_eshape 1
   0 + (0 < f) | (0 < open) & 0 = l:p_erCell l:p_erUnit f
 }
-# :: (Num a, Num b, Num c, Truthy c) => a -> b -> c
+# :: (Num a, Num b) => a -> b -> Int
 ## The singles of grid g with candidates c, one-hot (81 by 9): a naked
 ## single is an empty cell with one candidate left; a hidden single a
 ## digit with only one place left in one of the cell's units.
@@ -68,7 +68,7 @@ l:p_ropagate := { g ->
   0 > 'm_in r_/ h ? h
   l:p_ropagate h
 }
-# :: (Num a, Num b, Truthy b) => Int -> a -> b
+# :: Num a => Int -> a -> Int
 ## 1 when grid g (candidates c) cannot be completed: a contradiction
 ## marked, a digit twice in a unit, or an empty cell with no candidate.
 l:b_roken := { g c ->
@@ -168,10 +168,10 @@ l:m_ove := { s rcd ->
   k := 1 + (9 * (f_irst rcd) - 1) + (2 s_elect rcd) - 1
   (l:g_ivens s) c_at ((l:g_rid s) * k != r_ange 81) + (3 s_elect rcd) * k = r_ange 81
 }
-# :: (Num a, Truthy a) => Int -> a
+# :: Int -> Int
 ## The candidates of the grid so far, 81 by 9.
 l:l_egal := { s -> l:c_andidates l:g_rid s }
-# :: (Num a, Truthy a) => Int -> a
+# :: Int -> Int
 ## 1 solved, else 0 (playing).
 l:s_tatus := { s -> 0 + (0 = '+ r_/ 0 + 0 = l:g_rid s) & n_ot (l:g_rid s) l:b_roken l:l_egal s }
 # :: Int -> Int

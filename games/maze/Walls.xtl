@@ -127,7 +127,7 @@ l:k_ey := { s name ->
 
 ### What it shows
 
-# :: (Any a, Eq b, Any c, Any d, Any e, Any f, Num g, Truthy g) => (a, b, c, d, e, f, b) -> g
+# :: (Any a, Eq b, Any c, Any d, Any e, Any f) => (a, b, c, d, e, f, b) -> Int
 ## 1 once you stand on the way out, else 0.
 l:s_tatus := { (G, at, f, n, seen, mp, goal) -> 0 + at = goal }
 # :: (Any a, Any c, Any d) => (a, b, b, b, c, d, b) -> b

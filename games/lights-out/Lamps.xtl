@@ -13,7 +13,7 @@
 # The row and column of each square, from 0.
 row := ((r_ange 25) - 1) d_iv 5
 col := ((r_ange 25) - 1) m_od 5
-# :: (Num a, Truthy a) => Unit -> a
+# :: Unit -> Int
 ## Which lights each press toggles: row i is square i's press, a 1 on
 ## every square at most one step away (itself and its four neighbors),
 ## all 625 pairs at once by two tables of distances.
@@ -85,7 +85,7 @@ l:p_ress := { s k -> (1 + l:m_oves s) c_at 0 c_at (l:l_ights s) l:a_fter 0 + k =
 # :: Int -> Int
 ## A hint: the first square of a solution of the board as it is.
 l:h_int := { s -> (l:m_oves s) c_at (f_irst (w_here 1 = l:s_olve l:l_ights s) c_at 0) c_at l:l_ights s }
-# :: (Num a, Num b, Truthy b) => a -> b
+# :: Num a => a -> Int
 ## 0 playing, 1 every light off.
 l:s_tatus := { s -> 0 + 0 = '+ r_/ l:l_ights s }
 

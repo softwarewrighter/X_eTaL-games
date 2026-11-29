@@ -1,5 +1,5 @@
 l:n_ew : (Any a, Num b, Num c) => a -> (Float, Float, b, c)
-l:t_ick : (Num a, Num b, Truthy b) => (Float, Float, a, b) -> Float -> (Float, Float, a, b)
+l:t_ick : Num a => (Float, Float, a, Int) -> Float -> (Float, Float, a, Int)
 l:k_ey : (Num a, Any b) => (Float, Float, a, b) -> Char -> (Float, Float, a, b)
 l:s_tatus : (Any a, Any b, Any c, Any d) => (a, b, c, d) -> c
 l:p_lace : (Any a, Any b, Any c, Any d) => (a, b, c, d) -> d

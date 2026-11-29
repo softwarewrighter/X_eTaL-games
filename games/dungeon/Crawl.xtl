@@ -211,7 +211,7 @@ l:d_raw := { (W, g, n, m, lv) ->
   ents := '{ i -> e_nclose h:e_ntity (100.0 * i s_elect 2 s_elect_2 P, 100.0 * i s_elect 1 s_elect_2 P, i s_elect k, 0 < i s_elect o) } e_ach r_ange t_ally live
   v sv:p_icture (v sv:r_ect "fill=\"#0b0b14\"") c_at (e_nclose d_isclose lv s_elect layers) c_at ents c_at top
 }
-# :: (Num a, Any b, Any c, Any d, Any e, Num f, Truthy f) => (a, b, c, d, e) -> f
+# :: (Num a, Any b, Any c, Any d, Any e) => (a, b, c, d, e) -> Int
 ## Which components each living entity has, a row each: hit points,
 ## attack, chase, heal, gold (1 where it has it), from the masks the
 ## macro wrote.

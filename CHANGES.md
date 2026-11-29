@@ -10,6 +10,10 @@ documentation, `plan` saga planning and reordering, `release`
 milestone release, `chore` agentrail bookkeeping (step complete, saga
 archive), `vendor` a refresh of the vendored X_eTaL.
 
+## 2026-11-29
+
+- 11:23 `vendor` X_eTaL moved from 0b3b3be to bcdd353 (2026-11-29, main), 88 commits: a function returning a comparison's number is now typed Int (X_eTaL's T10), so 13 type-listing goldens (25 lines, `(Num b, Truthy b) => ... -> b` now `... -> Int`) are re-blessed and the matching `# ::` type comments in 13 libraries follow; no program output changed. `a_ssert<` now stops on a failed guarantee (MC34): every guarantee holds, so no golden moved. Every Cargo.lock (21 pages, the microscope, the vendor probe) gains the new crates xetal-assemble, xetal-progression, xetal-range and xetal-window. Sample gate green but for the BSD-sed tooling self-test and stargazer's catalog fetch (both environment, also at 0b3b3be); the sudoku page crate tested.
+
 ## 2026-11-17
 
 - 19:07 `chore` Saga step xetal-bump-member completed.

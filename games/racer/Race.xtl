@@ -141,7 +141,7 @@ h:f_inish := { (W, t, st, pl) ->
   LAPS > me s_elect h:l_ap W ? (W, t, 0, 0)
   (W, t, 1, me s_elect h:p_laces W)
 }
-# :: (Num a, Num b, Truthy b) => (Float, Float, a, b) -> Float -> (Float, Float, a, b)
+# :: Num a => (Float, Float, a, Int) -> Float -> (Float, Float, a, Int)
 ## A tick of the clock, dt seconds: before the lights go only the time
 ## moves; then the cars drive, move and pass points of the track, each a
 ## system over every car at once. A race finished stays as it is.

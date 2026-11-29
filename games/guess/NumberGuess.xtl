@@ -9,7 +9,7 @@ l:top := 100
 # :: Int -> Int
 ## A new game: the secret, 1 to n.
 l:n_ew := { n -> r_oll! n }
-# :: (Ord a, Num b, Truthy b) => a -> a -> b
+# :: Ord a => a -> a -> Int
 ## The answer to guess g for secret t: -1 the secret is higher, 1 lower,
 ## 0 right; the sign of the difference as a fork, (t < g) - (t > g).
 ## Item by item, so it answers many guesses (or games) at once.
