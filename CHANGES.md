@@ -12,6 +12,8 @@ archive), `vendor` a refresh of the vendored X_eTaL.
 
 ## 2026-11-29
 
+- 11:25 `docs` Asks re-read against X_eTaL bcdd353: three landed. `[]T_ABLE`/`[]L_IST` paths beside the program (their QD9; capitals still runs from its directory, harmless), a functional update as `a_mend` (the games still use their `l:u_pdate`), and `[]G_RID` of numbers as `[]N_GRID` with `[]S_CALE` (boards of numbers still printed as text). Moving the games onto them is game work, not done here.
+
 - 11:23 `vendor` X_eTaL moved from 0b3b3be to bcdd353 (2026-11-29, main), 88 commits: a function returning a comparison's number is now typed Int (X_eTaL's T10), so 13 type-listing goldens (25 lines, `(Num b, Truthy b) => ... -> b` now `... -> Int`) are re-blessed and the matching `# ::` type comments in 13 libraries follow; no program output changed. `a_ssert<` now stops on a failed guarantee (MC34): every guarantee holds, so no golden moved. Every Cargo.lock (21 pages, the microscope, the vendor probe) gains the new crates xetal-assemble, xetal-progression, xetal-range and xetal-window. Sample gate green but for the BSD-sed tooling self-test and stargazer's catalog fetch (both environment, also at 0b3b3be); the sudoku page crate tested.
 
 ## 2026-11-17
