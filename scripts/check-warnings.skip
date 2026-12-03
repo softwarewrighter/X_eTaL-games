@@ -1,0 +1,2 @@
+# Workspaces scripts/check-warnings.sh leaves out, each with its reason.
+games/stargazer/web  # needs assets/cache/sky.toml, which assets/fetch.sh downloads (third-party, never committed); run the fetch first where the network allows it

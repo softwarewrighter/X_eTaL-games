@@ -561,7 +561,7 @@ pub fn game_page(g: &Game) -> Html {
                     }
                     <section class="panel">
                         <h2>{format!("The scripted game: {}", g.script_name)}</h2>
-                        <p class="note">{format!("Run as a notebook, as just show runs it (seed 1): each statement, then what it printed. Everything below the source is X_eTaL's output.")}</p>
+                        <p class="note">{"Run as a notebook, as just show runs it (seed 1): each statement, then what it printed. Everything below the source is X_eTaL's output."}</p>
                         <Notebook ..g.clone() />
                     </section>
                 </div>
