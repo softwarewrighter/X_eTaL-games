@@ -10,6 +10,10 @@ documentation, `plan` saga planning and reordering, `release`
 milestone release, `chore` agentrail bookkeeping (step complete, saga
 archive), `vendor` a refresh of the vendored X_eTaL.
 
+## 2026-12-19
+
+- 10:51 `vendor` X_eTaL pinned at c8ed0ab5 (main of 2026-12-18, from bcdd353, 261 commits); the Cargo.lock files follow the clone's crates. No game's X_eTaL needed a change: `xetal lint` finds nothing in any game or library, and neither breaking change since bcdd353 (a name bound in a function is its own, step 237; a function name's underline on its first letter, step 233) touches them. Every game's goldens, web tests (native and wasm32) pass. Ask G12 (numbers in data files, `.xtln`) marked landed; capitals and stargazer still read TOML. `test` capitals' and stargazer's every-click checks drop the box-drawing lines with `grep -F` (fixed strings) instead of a bracket expression, which matched single bytes where no UTF-8 locale is set, and dropped the line under test. The selftest sets a status with `sed -i.bak` (GNU and BSD). Stargazer was not run here: its catalog hosts refused this cloud session.
+
 ## 2026-12-02
 
 - 19:52 `build` Rust pinned at 1.100.1 in rust-toolchain.toml (with rustfmt, clippy and the wasm32 target; the user, as in X_eTaL), so every machine and agent builds and lints with one version. `just warnings` (scripts/check-warnings.sh) runs the two never-deferred checks, a warning-free `cargo build --all-targets` and `cargo clippy --all-targets --all-features -- -D warnings`, in every Cargo workspace or those named; `just toolchain-bump [VERSION]` (scripts/toolchain-bump.sh) moves the pin after `rustup update` and runs the check. docs/toolchain.md says how; CLAUDE.md points to it. At 1.100.1 clippy found one `useless_format` in shared/microscope/src/page.rs (a literal through `format!`), now the literal; scripts/check-warnings.skip leaves out games/stargazer/web, which needs the sky catalog assets/fetch.sh downloads (the catalog host refused this cloud session). `just warnings` passes; microscope's tests pass.

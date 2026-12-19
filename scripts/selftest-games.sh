@@ -76,6 +76,6 @@ grep -q "may not share the game's name" <<<"$said" \
   || { echo "selftest: a library named like the game was not reported" >&2; exit 1; }
 expect fail "a library named like the game"
 rm -f "$g/Probe.xtl"
-sed -i '' 's/^status = .*/status = "bogus"/' "$g/game.toml"
+sed -i.bak 's/^status = .*/status = "bogus"/' "$g/game.toml" && rm -f "$g/game.toml.bak"
 expect fail "a bad status"
 echo "selftest-games: ok"

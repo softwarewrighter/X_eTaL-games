@@ -69,7 +69,7 @@ u:r_ound := { a ->
 '{ a -> '+ r_/ '{ j -> a u:b_utton j } e_ach r_ange nb } e_ach (r_ange nb) - 1
 '{ a -> e_nclose u:r_ound a } e_ach (r_ange nb) - 1
 XTL
-got="$(cd "$tmp" && cp "$here/places.toml" "$here/stars.toml" . 2>/dev/null; XETAL_PATH="$root/lib" "$root/bin/xetal" run --seed 1 every.xtl 2>&1 | grep -v '[┌└]' | tr -d '│' | tr -s ' ' | sed 's/^ //; s/ $//')"
+got="$(cd "$tmp" && cp "$here/places.toml" "$here/stars.toml" . 2>/dev/null; XETAL_PATH="$root/lib" "$root/bin/xetal" run --seed 1 every.xtl 2>&1 | grep -Fv -e '┌' -e '└' | tr -d '│' | tr -s ' ' | sed 's/^ //; s/ $//')"
 want="7 7 7 7 7 7 7
 5 20 5 20 5 20 5 20 5 20 5 20 5 20"
 [ "$got" = "$want" ] || { echo "stargazer/test.sh: every click: expected"; echo "$want"; echo "got"; echo "$got"; exit 1; }
