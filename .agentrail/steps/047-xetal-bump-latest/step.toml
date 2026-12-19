@@ -1,0 +1,9 @@
+number = 47
+slug = "xetal-bump-latest"
+status = "completed"
+description = "the user (2026-12-17, via X_eTaL-overview's stale page): bring X_eTaL-games f..."
+role = "production"
+context_files = []
+created_at = "2026-12-19T18:34:00"
+completed_at = "2026-12-19T19:09:53"
+commits = ["b35fecc2bde07b8d835723e7b02ca3cd0db4a3cd"]

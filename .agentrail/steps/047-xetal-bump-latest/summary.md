@@ -1,0 +1,1 @@
+X_eTaL pinned at c8ed0ab5 (from bcdd353); no game needed a change; capitals and stargazer tests and the selftest made portable (locale, sed); ask G12 marked landed (TOML still in use). Gate passes but stargazer (catalog hosts blocked in this cloud session).
