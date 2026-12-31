@@ -1,0 +1,1 @@
+the user (2026-12-30): fetch, fast-forward, then move the pinned X_eTaL from c8ed0ab5 to the latest main, which has a fix the evolving game needs; fix what the move breaks, re-run the gates, re-read the asks.
