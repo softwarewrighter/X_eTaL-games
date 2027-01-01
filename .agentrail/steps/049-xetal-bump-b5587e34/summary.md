@@ -1,0 +1,1 @@
+X_eTaL pinned at b5587e34 (from d1360677, 6 commits): every golden passes unchanged. Warnings, page crates, page builds and native timings pass; in the browser test only racer misses the clock check (four games did at d1360677), so it varies near its limit: step 50 realtime-clock.
