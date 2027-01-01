@@ -10,6 +10,10 @@ documentation, `plan` saga planning and reordering, `release`
 milestone release, `chore` agentrail bookkeeping (step complete, saga
 archive), `vendor` a refresh of the vendored X_eTaL.
 
+## 2026-12-31
+
+- 17:56 `vendor` X_eTaL pinned at b5587e34 (main of 2026-12-31, from d1360677, 6 commits), asked for by the evolving game. A relative data path is now found beside the program, whichever file reads it (its EG5, X_eTaL's step 302); `[]ENV` and include search roots (`XETAL_INCLUDE`) are new. No game needed a change: every golden passes as it was, the games that load TOML among them. The ask on data paths says the new rule, and the capitals README drops its workaround. The pages, their tests, warnings and timings pass; in the browser test only racer misses the clock check (1 s played in 3 s open), where four games did at d1360677, so the check is near its limit here (saga step realtime-clock).
+
 ## 2026-12-30
 
 - 21:25 `vendor` X_eTaL pinned at d1360677 (main of 2026-12-30, from c8ed0ab5, 47 commits), which has the fix the evolving game asked for (its EG3, X_eTaL's step 301): a named function made in a function body no longer keeps every argument and local for the rest of the run. Every Cargo.lock follows the clone's crates. No game's X_eTaL needed a change, and its new lint, `mutable-holds-function`, finds nothing in the games or libraries. Stargazer, not run at the last two moves, gets the narrower type its siblings got at bcdd353 (`l:s_tatus : Int -> Int`; golden and type comment). In the asks, the join of boxed texts is noted as landed (`e_nlist`); the games still use `t:j_oin`. The full gate passes but for one browser check: the clock of falling blocks, racer, tower defense and raycaster (asteroids in one run of two) shows 1 s after 3 s open, where 2 is asked. Falling blocks and racer fail it the same way with X_eTaL 0b3b3be (2026-11-17), so this move did not cause it; saga step realtime-clock follows it up.

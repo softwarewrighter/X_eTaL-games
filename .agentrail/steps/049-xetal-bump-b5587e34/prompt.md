@@ -1,0 +1,1 @@
+the user (2026-12-31, passing on a request from the evolving-game agent): set XETAL_COMMIT to b5587e34 (from d1360677) and check that the games' goldens pass there.

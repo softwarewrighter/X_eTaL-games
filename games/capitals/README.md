@@ -106,6 +106,3 @@ All named in [`docs/xetal-asks.md`](../../docs/xetal-asks.md):
   (raze) built-in yet.
 - Numbers are strings in TOML (X_eTaL's data-only `.xtln` would carry
   them as numbers), read with `n_umbers` one short string at a time.
-- The data files are named relative to the game's directory, where
-  every recipe runs the programs: `[]T_ABLE` reads paths relative to
-  the working directory.
